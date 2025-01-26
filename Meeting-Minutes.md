@@ -1,0 +1,36 @@
+# Table of Contents
+- [Meeting #1: January 25th](#meeting-1-january-25th)
+
+## Meeting #1: January 25th
+
+**Attendance:** Irina, Annabel, Oviya, Niki, Jackson
+
+### Agenda:
+1. Getting started: Understanding requirements, Review rubric, Delegating tasks for next week
+
+2. Phase 1 deliverables:
+  * Setup scrum -- Saturdays at 2pm
+  * Scrum Master -- Irina
+  * Meeting minutes -- Annabel
+  * Diagrams
+    * Jackson set up the draw.io, it is in the Google drive.
+    * Context diagram
+  * Domain model
+    * Reviewer: Oviya
+  * Project Definition
+    * Zenhub assignee: Irina
+    * Documentation assignee: Oviya
+  * Problem definition
+    * Documentation Assignee: Niki
+  * Technology
+    * Libraries, testing, etc
+    * Prioritize 3rd party libraries
+    * Assignee: Annabel
+  * Team members and roles:
+    * Team name: Planini
+    * Scrum Master: Irina
+    * Diamgrams: Jackson
+    * Document & Requirements: Oviya, Niki
+    * Tech Stack Research: Annabel
+3. Action Items:
+  * Phase 1 deliverables: Project def, Problem def, Tech Stack, Context & Domain diagrams.

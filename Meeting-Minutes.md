@@ -5,7 +5,7 @@
 
 **Attendance:** Irina, Annabel, Oviya, Niki, Jackson
 
-### Agenda:
+**Agenda:**
 1. Getting started: Understanding requirements, Review rubric, Delegating tasks for next week
 
 2. Phase 1 deliverables:
@@ -32,5 +32,9 @@
     * Diamgrams: Jackson
     * Document & Requirements: Oviya, Niki
     * Tech Stack Research: Annabel
-3. Action Items:
+
+**Action Items:**
   * Phase 1 deliverables: Project def, Problem def, Tech Stack, Context & Domain diagrams.
+  * Tech Stack meeting this Tuesday after 343 lecture.
+  * Github Repo setup.
+  * Meeting with the TA - ask the questions in discord channel.

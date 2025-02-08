@@ -1,6 +1,7 @@
 # Table of Contents
 - [Meeting #1: January 25th](#meeting-1-january-25th)
 - [Meeting #2: January 28th](#meeting-2-january-28th)
+- [Meeting #3: February 8th](#meeting-2-february-8th)
 
 ## Meeting #1: January 25th
 
@@ -40,9 +41,28 @@
   * Github Repo setup.
   * Meeting with the TA - ask the questions in discord channel.
 
+
+
 ## Meeting #2: January 28th
 
 **Attendance:** Annabel, Oviya, Niki, Jackson
 
 **Agenda:**
 1. Deciding Tech Stack: Flutter, Dart, GitHub Actions for CI/CD
+
+
+
+## Meeting #3: February 8th
+
+**Attendance:** Irina, Annabel, Oviya, Niki, Jackson
+
+**Agenda:**
+1. Use Cases
+2. Distribute work for Sprint 2
+
+**Action Items for Next Meeting**:
+  * Irina: Networking & Engagement, Payment & Financial Management
+  * Oviya: Event Promotion, Payment & Financial Management
+  * Niki: Event Planning & Scheduling
+  * Jackson: Attendee Regitration & Management
+  * Annabel: Analytics & Reporting, ChatBot, GitHub setup (merging, PRs, code formatting, environment setup guide)

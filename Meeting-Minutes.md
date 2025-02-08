@@ -1,5 +1,6 @@
 # Table of Contents
 - [Meeting #1: January 25th](#meeting-1-january-25th)
+- [Meeting #2: January 28th](#meeting-2-january-28th)
 
 ## Meeting #1: January 25th
 
@@ -38,3 +39,10 @@
   * Tech Stack meeting this Tuesday after 343 lecture.
   * Github Repo setup.
   * Meeting with the TA - ask the questions in discord channel.
+
+## Meeting #2: January 28th
+
+**Attendance:** Annabel, Oviya, Niki, Jackson
+
+**Agenda:**
+1. Deciding Tech Stack: Flutter, Dart, GitHub Actions for CI/CD

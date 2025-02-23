@@ -1,7 +1,8 @@
 # Table of Contents
 - [Meeting #1: January 25th](#meeting-1-january-25th)
 - [Meeting #2: January 28th](#meeting-2-january-28th)
-- [Meeting #3: February 8th](#meeting-2-february-8th)
+- [Meeting #3: February 8th](#meeting-3-february-8th)
+- [Meeting #4: February 15th](#meeting-4-february-15th)
 
 ## Meeting #1: January 25th
 
@@ -66,3 +67,22 @@
   * Niki: Event Planning & Scheduling
   * Jackson: Attendee Regitration & Management
   * Annabel: Analytics & Reporting, ChatBot, GitHub setup (merging, PRs, code formatting, environment setup guide)
+
+
+## Meeting #4: February 15th
+
+**Attendance:** Irina, Oviya, Niki (Annabel and Jackson are sick)
+
+**Agenda:**
+1. Use Cases Progress
+
+**Action Items for Next Meeting**:
+  * Get all Use Case diagrams / other architecture diagrams done
+  * Finish at least 1 respective UC diagram before meeting with TA to validate work with him
+
+**Next meeting plans**:
+  * Discuss general outline of the UI
+  * Start implementation / environments on everyone’s computers
+
+
+
